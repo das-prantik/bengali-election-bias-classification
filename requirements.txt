@@ -1,0 +1,12 @@
+torch
+transformers
+huggingface_hub
+wandb
+gradio
+scikit-learn
+scipy
+pandas
+numpy
+matplotlib
+jupyter
+git+https://github.com/csebuetnlp/normalizer
