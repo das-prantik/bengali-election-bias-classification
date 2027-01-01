@@ -1,0 +1,1 @@
+West Bengal election dataset: 1,000 Bengali sentences labelled Bias / No Bias (500 each). The sentences were generated based on news channel transcripts,so they are not direct quotes from news media. Many follow repeated patterns. Group 2 uses rows 201–400.
